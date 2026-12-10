@@ -7,7 +7,7 @@
 [![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-orange)](https://matplotlib.org/)
 [![MATLAB](https://img.shields.io/badge/MATLAB-Experiments-red)](https://www.mathworks.com/products/matlab.html)
 
-**A practical, beginner-friendly collection of Digital Signal Processing experiments and programming lessons.**
+**A practical collection of Digital Signal Processing experiments, implemented in both Python and MATLAB.**
 
 [Python track](#-python-track) · [MATLAB track](#-matlab-track) · [B.Tech experiments](#-btech-experiments) · [Quick start](#-quick-start)
 
@@ -17,13 +17,17 @@
 
 ## Overview
 
-DSP-LAB combines the foundations of programming with hands-on Digital Signal Processing concepts. It is designed for students who want to learn DSP using either Python or MATLAB.
+DSP-LAB is organized as a two-language DSP laboratory. Start with the beginner lessons,
+then work through the numbered programs to understand how signals are sampled,
+analyzed, transformed, and filtered.
 
-- Generate, combine, and visualize signals
-- Understand sampling and signal reconstruction
-- Explore Fourier analysis and frequency responses
-- Implement and compare FIR filter designs
-- Practice core programming concepts through short, focused lessons
+- Generate standard discrete-time sequences and sinusoidal signals
+- Apply the Nyquist theorem and observe aliasing
+- Reconstruct sampled signals using sinc interpolation and zero-order hold
+- Compute convolution and correlation
+- Compare manual DFT/FFT implementations with built-in functions
+- Design FIR and IIR filters, including Butterworth filters
+- Plot poles, zeros, impulse responses, magnitude responses, and phase responses
 
 ## Learning paths
 
@@ -75,22 +79,30 @@ The MATLAB exercises mirror the Python curriculum. Open a script in MATLAB or ru
 
 Additional MATLAB instructions are available in the [MATLAB guide](./matlab/README.md).
 
-## DSP programs
+## DSP program suite
 
-After the basics, these programs cover the core DSP experiments. The Python and MATLAB versions follow the same order.
+The core curriculum contains ten numbered experiments. The Python and MATLAB versions
+use the same parameters and follow the same sequence, making it easy to compare
+implementations.
+
+**Recommended order:** `01` → `02` → `03` → `04` → `05` → `06` → `07` → `08` → `09` → `10`
 
 | # | Topic | Python | MATLAB |
 |---|-------|--------|--------|
-| 01 | Signal generation (impulse, step, ramp, sinusoid) | [py](./python/python%20dsp/01_signal_generation.py) | [m](./matlab/matlab%20dsp/01_signal_generation.m) |
-| 02 | Sampling and the Nyquist theorem | [py](./python/python%20dsp/02_nyquist_sampling.py) | [m](./matlab/matlab%20dsp/02_nyquist_sampling.m) |
-| 03 | Aliasing | [py](./python/python%20dsp/03_aliasing.py) | [m](./matlab/matlab%20dsp/03_aliasing.m) |
-| 04 | Signal reconstruction (sinc and zero-order hold) | [py](./python/python%20dsp/04_signal_reconstruction.py) | [m](./matlab/matlab%20dsp/04_signal_reconstruction.m) |
-| 05 | Linear convolution | [py](./python/python%20dsp/05_convolution.py) | [m](./matlab/matlab%20dsp/05_convolution.m) |
-| 06 | Auto- and cross-correlation | [py](./python/python%20dsp/06_correlation.py) | [m](./matlab/matlab%20dsp/06_correlation.m) |
-| 07 | DFT and FFT | [py](./python/python%20dsp/07_dft_fft.py) | [m](./matlab/matlab%20dsp/07_dft_fft.m) |
-| 08 | FIR filter design (window method) | [py](./python/python%20dsp/08_fir_filter.py) | [m](./matlab/matlab%20dsp/08_fir_filter.m) |
-| 09 | IIR filter design (Butterworth) | [py](./python/python%20dsp/09_iir_filter.py) | [m](./matlab/matlab%20dsp/09_iir_filter.m) |
-| 10 | Poles, zeros, and frequency response | [py](./python/python%20dsp/10_pole_zero_frequency_response.py) | [m](./matlab/matlab%20dsp/10_pole_zero_frequency_response.m) |
+| 01 | Discrete sequences: impulse, step, ramp, exponential, sine, and cosine | [View](./python/python%20dsp/01_signal_generation.py) | [View](./matlab/matlab%20dsp/01_signal_generation.m) |
+| 02 | Sampling a continuous signal and testing the Nyquist criterion | [View](./python/python%20dsp/02_nyquist_sampling.py) | [View](./matlab/matlab%20dsp/02_nyquist_sampling.m) |
+| 03 | Aliasing, apparent frequency, and FFT spectrum visualization | [View](./python/python%20dsp/03_aliasing.py) | [View](./matlab/matlab%20dsp/03_aliasing.m) |
+| 04 | Reconstruction with sinc interpolation and zero-order hold | [View](./python/python%20dsp/04_signal_reconstruction.py) | [View](./matlab/matlab%20dsp/04_signal_reconstruction.m) |
+| 05 | Manual and built-in linear convolution; moving-average filtering | [View](./python/python%20dsp/05_convolution.py) | [View](./matlab/matlab%20dsp/05_convolution.m) |
+| 06 | Auto-correlation and cross-correlation with delay estimation | [View](./python/python%20dsp/06_correlation.py) | [View](./matlab/matlab%20dsp/06_correlation.m) |
+| 07 | DFT from its definition, FFT, inverse FFT, Parseval, and leakage | [View](./python/python%20dsp/07_dft_fft.py) | [View](./matlab/matlab%20dsp/07_dft_fft.m) |
+| 08 | Hamming-window low-pass FIR design and noise removal | [View](./python/python%20dsp/08_fir_filter.py) | [View](./matlab/matlab%20dsp/08_fir_filter.m) |
+| 09 | Butterworth IIR design, causal filtering, and `filtfilt` | [View](./python/python%20dsp/09_iir_filter.py) | [View](./matlab/matlab%20dsp/09_iir_filter.m) |
+| 10 | Poles, zeros, impulse response, step response, and frequency response | [View](./python/python%20dsp/10_pole_zero_frequency_response.py) | [View](./matlab/matlab%20dsp/10_pole_zero_frequency_response.m) |
+
+See the language-specific guides for setup and run instructions:
+[Python DSP guide](./python/python%20dsp/README.md) ·
+[MATLAB DSP guide](./matlab/matlab%20dsp/README.md)
 
 ## B.Tech experiments
 
@@ -118,20 +130,29 @@ python -m pip install numpy matplotlib scipy jupyter
 jupyter notebook
 ```
 
-Run a basic lesson directly:
+Run a basic lesson or an experiment directly:
 
 ```bash
 python "python/python basics/11_first_signal.py"
+python "python/python dsp/07_dft_fft.py"
 ```
 
-Open any notebook under [`python/btech`](./python/btech/) with Jupyter.
+Open the Jupyter notebooks under [`python/btech`](./python/btech/) by running:
+
+```bash
+jupyter notebook python/btech
+```
 
 ### MATLAB
 
 1. Open MATLAB and add the repository folder to the MATLAB path.
-2. Navigate to [`matlab/matlab basics`](./matlab/matlab%20basics/).
-3. Open a `.m` file.
-4. Press **Run**, or execute `run('01_variables.m')` from the Command Window.
+2. Navigate to [`matlab/matlab dsp`](./matlab/matlab%20dsp/) or [`matlab/matlab basics`](./matlab/matlab%20basics/).
+3. Open a `.m` file and press **Run**, or execute a script from the Command Window:
+
+```matlab
+run('02_nyquist_sampling.m')
+run('07_dft_fft.m')
+```
 
 Because MATLAB scripts beginning with a digit cannot be run by typing only their names, use `run()` or the Run button.
 
