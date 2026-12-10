@@ -31,6 +31,8 @@ DSP-LAB combines the foundations of programming with hands-on Digital Signal Pro
 |------|----------|-------------|
 | [Python basics](./python/python%20basics/) | Beginners starting with code and NumPy | Python 3 |
 | [MATLAB basics](./matlab/matlab%20basics/) | Students working in MATLAB | MATLAB |
+| [Python DSP programs](./python/python%20dsp/) | Core DSP experiments in Python | Python 3, NumPy, SciPy |
+| [MATLAB DSP programs](./matlab/matlab%20dsp/) | Core DSP experiments in MATLAB | MATLAB (Signal Processing Toolbox for 08, 09) |
 | [B.Tech experiments](./python/btech/) | DSP lab notebooks and reports | Jupyter, NumPy, SciPy |
 
 ## Python track
@@ -72,6 +74,23 @@ The MATLAB exercises mirror the Python curriculum. Open a script in MATLAB or ru
 | [11_first_signal.m](./matlab/matlab%20basics/11_first_signal.m) | Sine waves, signal addition, noise, and power |
 
 Additional MATLAB instructions are available in the [MATLAB guide](./matlab/README.md).
+
+## DSP programs
+
+After the basics, these programs cover the core DSP experiments. The Python and MATLAB versions follow the same order.
+
+| # | Topic | Python | MATLAB |
+|---|-------|--------|--------|
+| 01 | Signal generation (impulse, step, ramp, sinusoid) | [py](./python/python%20dsp/01_signal_generation.py) | [m](./matlab/matlab%20dsp/01_signal_generation.m) |
+| 02 | Sampling and the Nyquist theorem | [py](./python/python%20dsp/02_nyquist_sampling.py) | [m](./matlab/matlab%20dsp/02_nyquist_sampling.m) |
+| 03 | Aliasing | [py](./python/python%20dsp/03_aliasing.py) | [m](./matlab/matlab%20dsp/03_aliasing.m) |
+| 04 | Signal reconstruction (sinc and zero-order hold) | [py](./python/python%20dsp/04_signal_reconstruction.py) | [m](./matlab/matlab%20dsp/04_signal_reconstruction.m) |
+| 05 | Linear convolution | [py](./python/python%20dsp/05_convolution.py) | [m](./matlab/matlab%20dsp/05_convolution.m) |
+| 06 | Auto- and cross-correlation | [py](./python/python%20dsp/06_correlation.py) | [m](./matlab/matlab%20dsp/06_correlation.m) |
+| 07 | DFT and FFT | [py](./python/python%20dsp/07_dft_fft.py) | [m](./matlab/matlab%20dsp/07_dft_fft.m) |
+| 08 | FIR filter design (window method) | [py](./python/python%20dsp/08_fir_filter.py) | [m](./matlab/matlab%20dsp/08_fir_filter.m) |
+| 09 | IIR filter design (Butterworth) | [py](./python/python%20dsp/09_iir_filter.py) | [m](./matlab/matlab%20dsp/09_iir_filter.m) |
+| 10 | Poles, zeros, and frequency response | [py](./python/python%20dsp/10_pole_zero_frequency_response.py) | [m](./matlab/matlab%20dsp/10_pole_zero_frequency_response.m) |
 
 ## B.Tech experiments
 
@@ -122,9 +141,11 @@ Because MATLAB scripts beginning with a digit cannot be run by typing only their
 DSP-LAB/
 ├── python/
 │   ├── python basics/       # Beginner Python and NumPy lessons
+│   ├── python dsp/          # DSP programs: sampling, FFT, filters
 │   └── btech/               # Jupyter notebooks and lab PDFs
 └── matlab/
-    └── matlab basics/       # MATLAB equivalents of the Python lessons
+    ├── matlab basics/       # MATLAB equivalents of the Python lessons
+    └── matlab dsp/          # MATLAB equivalents of the DSP programs
 ```
 
 ## Contributing
